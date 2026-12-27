@@ -1,0 +1,1 @@
+{"schema_version":1,"current_feature":"loader_basic","features":[{"id":"loader_basic","title":"Basic GLTF Loader","status":"done","acceptance":["Can load a GLTF model and render it in a scene"],"implementation":["src/LoaderBasic.js","src/index.html"],"tests":["test/LoaderBasic.test.js"]}],"notes":"First feature: basic GLTF loader integration - completed and verified"}

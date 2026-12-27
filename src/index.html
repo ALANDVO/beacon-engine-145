@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beacon Engine 145 - Basic GLTF Loader</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      overflow: hidden;
+      background-color: #0a0a0f;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    #canvas {
+      width: 100vw;
+      height: 100vh;
+    }
+    .info-panel {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      color: #e0e0e0;
+      background: rgba(10, 10, 15, 0.8);
+      padding: 16px;
+      border-radius: 8px;
+      backdrop-filter: blur(4px);
+      max-width: 300px;
+      z-index: 100;
+    }
+    .info-panel h1 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .info-panel p {
+      font-size: 0.875rem;
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+    .info-panel a {
+      color: #1d9bf0;
+      text-decoration: none;
+    }
+    .info-panel a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="info-panel">
+    <h1>Beacon Engine 145</h1>
+    <p>Basic GLTF Loader Demo</p>
+    <p>Loading a 3D model via GLTF format.</p>
+    <p><a href="https://github.com/mrdoob/three.js" target="_blank">three.js</a> - JavaScript 3D Library</p>
+  </div>
+  <canvas id="canvas"></canvas>
+  
+  <script type="module">
+    import { createSceneWithGLTF } from './LoaderBasic.js';
+    
+    // Initialize the scene with a GLTF model
+    const canvasElement = document.getElementById('canvas');
+    
+    // Replace with your GLTF model URL
+    const gltfUrl = 'models/sample.gltf';
+    
+    createSceneWithGLTF(gltfUrl, canvasElement)
+      .catch(error => {
+        console.error('Failed to initialize scene:', error);
+      });
+  </script>
+</body>
+</html>

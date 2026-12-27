@@ -1,0 +1,16 @@
+{
+  "name": "beacon-engine-145",
+  "version": "1.1.0",
+  "description": "Beacon Engine 145 - JavaScript 3D Library",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["threejs", "3d", "webgl"],
+  "author": "Alan Vo",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.188.0"
+  }
+}
